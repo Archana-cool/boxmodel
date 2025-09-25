@@ -1,0 +1,35 @@
+.t1{
+    border:5px solid blue;
+    padding: 15px;
+    margin: 10px;
+}
+.t2{
+    border: 3px solid darkmagenta;
+    padding: 20px 10px;
+    margin: 35px 15px;
+}
+.t3{
+    border: 6px solid black;
+    padding: 5px 10px 15px 20px;
+    margin:10px 15px 20px 25px;
+}
+.t4{
+    border: 8px solid red;
+    padding-top: 45px;
+    margin-top: 30px;
+}
+.t5{
+    border: 8px solid red;
+    padding-bottom: 45px;
+    margin-bottom: 30px;
+}
+.t6{
+    border: 5px solid darkgoldenrod;
+    padding-left: 40px;
+    margin-left: 40px;
+}
+.t7{
+    border:6px solid darkgoldenrod;
+    padding-right: 50px;
+    margin-right: 40px;
+}
